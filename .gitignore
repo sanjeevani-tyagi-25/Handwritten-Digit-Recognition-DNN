@@ -1,0 +1,58 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+.conda/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.local
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dataset cache & large raw files (keep data/README.md)
+data/*
+!data/README.md
+
+# Saved model artifacts (keep models/.gitkeep)
+models/*
+!models/.gitkeep
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# Generated outputs & plots (keep outputs/.gitkeep)
+outputs/*
+!outputs/.gitkeep
+
+# Streamlit local config / secrets
+.streamlit/secrets.toml
+
+# Logs
+logs/
+*.log
