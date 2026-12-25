@@ -1562,31 +1562,30 @@ def render_predict_page(model: Any, theme: dict[str, str]) -> None:
 
                 canvas_key = f"digit_drawing_canvas_{st.session_state['canvas_reset_nonce']}"
                 canvas_result = st_canvas(
-                    fill_color="rgba(0, 0, 0, 0)",
-                    stroke_width=stroke_width,
-                    stroke_color=ink_hex,
-                    background_color=bg_hex,
-                    update_streamlit=True,
-                    height=config.CANVAS_SIZE,
-                    width=config.CANVAS_SIZE,
-                    drawing_mode="freedraw",
-                    return_image_data=True,
-                    key=canvas_key,
-                )
+                fill_color="rgba(0, 0, 0, 0)",
+                stroke_width=stroke_width,
+                stroke_color=ink_hex,
+                background_color=bg_hex,
+                update_streamlit=True,
+                height=config.CANVAS_SIZE,
+                width=config.CANVAS_SIZE,
+                drawing_mode="freedraw",
+                key=canvas_key,
+                 )
 
                 btn_col1, btn_col2 = st.columns([1.4, 1], gap="small")
                 with btn_col1:
                     predict_clicked = st.button(
                         "Predict Digit",
                         type="primary",
-                        width="stretch",
+                        use_container_width=True,
                         key="predict_drawn_btn",
                     )
                 with btn_col2:
                     if st.button(
                         "Clear",
                         type="secondary",
-                        width="stretch",
+                        use_container_width=True,
                         key="reset_canvas_btn",
                     ):
                         st.session_state["canvas_reset_nonce"] += 1
