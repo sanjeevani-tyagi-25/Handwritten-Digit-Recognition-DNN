@@ -1487,10 +1487,11 @@ def render_predict_page(model: Any, theme: dict[str, str]) -> None:
                 if st.button(
                     "Clear / Reset Upload",
                     type="secondary",
-                    width="stretch",
+                    use_container_width=True,
+                    ):
                     disabled=uploaded_file is None and "last_upload_result" not in st.session_state,
                     key="reset_upload_btn",
-                ):
+            
                     st.session_state["upload_reset_nonce"] += 1
                     st.session_state.pop("last_upload_orig", None)
                     st.session_state.pop("last_upload_preview", None)
