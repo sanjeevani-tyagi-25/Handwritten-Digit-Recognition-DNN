@@ -9,7 +9,6 @@
 An end-to-end, modular Deep Learning project for classifying handwritten digits (`0`-`9`) using a configurable TensorFlow/Keras Deep Neural Network (DNN) trained on the MNIST dataset and served through an interactive Streamlit dashboard (`DIGIT.AI`).
 
 ---
-
 ## Project Overview
 
 Recognizing freehand handwritten digits from raw images or sketchpad drawings is a classic computer vision and multi-class classification problem with applications in form digitization, document indexing, and optical character recognition (OCR). Variations in stroke thickness, writing style, image scale, background brightness, and digit alignment make direct pixel classification sensitive to input preprocessing.
