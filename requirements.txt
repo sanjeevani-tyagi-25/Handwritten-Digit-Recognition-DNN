@@ -1,27 +1,25 @@
 # ==============================================================================
 # Handwritten Digit Recognition using Deep Neural Network (DNN)
-# Compatible with Python 3.10 and Python 3.11 (Windows CPU-ready)
+# Python 3.11 compatible
 # ==============================================================================
 
-# Deep Learning Framework (includes tf.keras)
-tensorflow>=2.15.0,<2.19.0
+# Deep Learning
+tensorflow==2.18.0
 
-# Core Scientific & Tabular Computing
-# NumPy is constrained below 2.0.0 to ensure broad compatibility across TF 2.15-2.18
-numpy>=1.26.0,<2.0.0
-pandas>=2.1.0,<3.0.0
-
-# Machine Learning Metrics & Utilities
-scikit-learn>=1.3.0,<2.0.0
+# Core Scientific Computing
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.6.1
 
 # Data Visualization
-matplotlib>=3.8.0,<4.0.0
-seaborn>=0.13.0,<1.0.0
-plotly>=5.18.0,<7.0.0
+matplotlib==3.9.4
+seaborn==0.13.2
+plotly==6.0.1
 
 # Image Processing
-pillow>=10.0.0,<13.0.0
+pillow==11.1.0
 
-# Web Dashboard & Interactive Drawing Canvas
-streamlit>=1.53
-streamlit-drawable-canvas[image]>=0.10.0
+# Web Dashboard
+streamlit==1.41.1
+pyarrow==17.0.0
+streamlit-drawable-canvas==0.9.3
