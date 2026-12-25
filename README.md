@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # DIGIT.AI - Handwritten Digit Recognition using Deep Neural Network (DNN)
 
 ![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11-3776AB?logo=python&logoColor=white)
@@ -245,6 +245,3 @@ Handwritten-Digit-Recognition-DNN/
 - **28x28 Grayscale Spatial Sensitivity:** Because the DNN flattens `28x28` grayscale images directly into `784` dense input features without convolutional spatial invariance, predictions depend heavily on clean digit isolation, polarity alignment, and `(14.0, 14.0)` centering.
 - **Preprocessing Sensitivity:** Uploaded images containing borders, shadows, ruled paper lines, multiple digits, or low contrast can affect Otsu thresholding and bounding-box cropping, directly impacting model predictions. The built-in **Preprocessing Pipeline Preview** expander helps inspect these intermediate stages before interpreting results.
 =======
-# Handwritten-Digit-Recognition-DNN
-Handwritten digit recognition using a Deep Neural Network (TensorFlow/Keras) with an interactive Streamlit dashboard.
->>>>>>> fb3dd6f553a301f60c0aa8ea2d93469e14edbb24
